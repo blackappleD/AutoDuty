@@ -66,6 +66,7 @@
         "MaxDistanceMelee": "目标最大距离 | 近战",
         "MaxDistanceRanged": "目标最大距离 | 远程",
         "PositionalRoleBased": "根据玩家职责设置方位",
+        "PositionalAvarice": "根据 Avarice 设置方位",
         "UseDefaultSettings": "使用默认 BMAI 设置",
         "UseDefaultSettingsHelp": "点击此按钮将重置你的 BMAI 配置为 AD 的默认和*推荐*设置"
       },

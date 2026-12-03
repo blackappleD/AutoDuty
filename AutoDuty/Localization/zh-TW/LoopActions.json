@@ -1,20 +1,16 @@
 {
   "LoopActions": {
-    "Hint": "按住 CTRL 可刪除項目",
-    "ExpandAll": "全部展開",
-    "CollapseAll": "全部摺疊",
-    "Executing": "正在執行：{0}",
+    "Hint": "按住 Ctrl 可刪除項目",
     "AutoEquip": {
-      "Name": "裝備推薦裝備",
       "GearSourceHelp": "原版 - 僅使用兵装庫(Armory Chest)裝備\n裝備管理器 - 調用 Gearsetter，可將淘汰裝備移至背包\n造型師 - 使用 Stylist 插件設置",
       "MoveOldToInventory": "將舊物品移至背包",
       "MoveOldToInventoryHelp": "除武器外，將被替換的裝備移至背包。",
+      "RequiresGearsetterOrStylist": "* 兵裝庫外的物品需要 Gearsetter 或 Stylist 插件",
+      "Name": "裝備推薦裝備",
       "MoveOldWeaponsToInventory": "同時將被替換的武器移至背包",
-      "MoveOldWeaponsToInventoryHelp": "武器無法先卸下（主手不允許為空），因此會先交換裝備新武器，再把舊武器從兵裝庫移到背包。可避免練級過程中主手兵裝庫被塞滿。",
-      "RequiresGearsetterOrStylist": "* 兵裝庫外的物品需要 Gearsetter 或 Stylist 插件"
+      "MoveOldWeaponsToInventoryHelp": "武器無法先卸下（主手不允許為空），因此會先交換裝備新武器，再把舊武器從兵裝庫移到背包。可避免練級過程中主手兵裝庫被塞滿。"
     },
     "Repair": {
-      "Name": "修理裝備",
       "Self": "自行修理",
       "SelfHelp": "使用暗物質自行修理 (需要對應等級的生產職業)",
       "CityNpc": "主城 NPC",
@@ -22,47 +18,108 @@
       "TriggerAt": "觸發條件 @",
       "PreferredRepairNPC": "首選修理 NPC：",
       "PreferredRepairNPCHelp": "建議將修理 NPC 與傳喚鈴以及返回位置（如可能）設置在同一地點",
-      "NPCSearchHint": "開始輸入 NPC 或地區名稱以搜尋",
-      "GrandCompanyInn": "冒險者分隊軍營"
+      "NPCSearchHint": "輸入 NPC 或區域名稱以搜尋",
+      "GrandCompanyInn": "冒險者分隊軍營",
+      "Name": "修理裝備"
     },
     "AutoRetainer": {
-      "Name": "AutoRetainer（自動僱員）",
       "PreferredSummoningBell": "首選傳喚鈴位置：",
       "PreferredSummoningBellHelp": "無論選擇哪個位置，如果你當前所在地有傳喚鈴，將優先前往該位置",
       "WaitingUpTo": "最多等待...",
-      "Seconds": "秒"
+      "Seconds": "秒",
+      "Name": "AutoRetainer（自動僱員）"
     },
     "PlaylistPreLoop": {
-      "Name": "播放清單循環前操作",
-      "Help": "處於播放清單模式時，切換到第一個項目指定的套裝"
+      "Help": "使用播放清單模式時，切換成第一個項目指定的套裝",
+      "Name": "播放清單循環前操作"
     },
     "PlaylistSwitchLoop": {
-      "Name": "播放清單副本切換",
-      "Help": "處於播放清單模式時，切換到下一個項目指定的套裝，並在適用時將目前循環切換到下一個播放清單項目"
+      "Help": "使用播放清單模式時，切換成下一個項目指定的套裝，並在適用時將目前循環切換至下一個播放清單項目",
+      "Name": "播放清單副本切換"
     },
     "TripleTriadSell": {
-      "Name": "出售幻卡",
       "SlotsOccupied": "佔用格數",
-      "CardCount": "卡片數量"
+      "CardCount": "幻卡數量",
+      "Name": "出售幻卡"
     },
     "Extract": {
-      "Name": "精煉魔晶石",
       "Equipped": "已裝備",
-      "All": "全部"
+      "All": "全部",
+      "Name": "精煉魔晶石"
     },
     "GCTurnIn": {
-      "Name": "繳納軍票",
       "InventorySlotsLeft": "剩餘背包格數 @",
-      "UseGCAetheryteTicket": "使用大國防聯軍傳送券"
+      "UseGCAetheryteTicket": "使用大國防聯軍傳送券",
+      "Name": "繳納軍票"
     },
     "Armoire": {
-      "Name": "時裝衣櫃",
-      "Help": "將物品存入時裝衣櫃"
+      "Help": "將物品放入收藏櫃",
+      "Name": "時裝衣櫃"
     },
     "Glamour": {
-      "Name": "幻化衣櫃",
-      "Help": "將物品存入幻化衣櫃"
+      "Help": "將物品放入投影台",
+      "Name": "幻化衣櫃"
     },
+    "Shop": {
+      "Help": "依 Knightshopper 的設定向各商店購買物品",
+      "CurrencySelection": "貨幣",
+      "Name": "商店購物"
+    },
+    "Desynth": {
+      "OnlySkillUps": "僅提升分解熟練度時分解",
+      "ItemLevelLimit": "物品等級限制",
+      "ItemLevelLimitHelp": "當你的分解技能達到物品等級 + 此限制時，停止分解該物品。",
+      "NQOnly": "全分解成普通品質道具",
+      "ProtectGearsets": "保護套裝",
+      "ProtectGearsetterUpgrades": "自動分解時保留 Gearsetter 建議的升級裝備",
+      "ProtectGearsetterUpgradesHelp": "尚未裝備但被 Gearsetter 建議為任何套裝升級的物品也會受到保護。需要安裝 Gearsetter 插件。",
+      "Categories": "分解類別",
+      "Name": "分解裝備"
+    },
+    "Coffers": {
+      "Help": "AutoDuty 會開啟裝備箱（例如騎士武器箱）",
+      "OpenCoffersWithGearset": "使用套裝開啟寶箱：",
+      "CurrentGearset": "當前套裝",
+      "UseBlacklist": "使用黑名單",
+      "UseBlacklistHelp": "可選擇禁止某些寶箱自動開啟。",
+      "SelectCoffer": "選擇寶箱",
+      "CofferName": "寶箱名稱",
+      "CofferNameHint": "開始輸入寶箱名稱以搜尋",
+      "AddCoffer": "新增寶箱",
+      "Name": "開啟裝備箱"
+    },
+    "Retire": {
+      "LifestreamNotRegistered": "尚未在 Lifestream 中登錄",
+      "AdjustForDutyModes": "依目前的副本模式調整",
+      "AdjustForDutyModesHelp": "冒險者分隊會返回軍營。\n鬥獸奇弈則不會執行任何動作",
+      "Name": "前往待機點"
+    },
+    "ConsumeItems": {
+      "AutoConsumeHelp": "AutoDuty 將在運行時和每次循環間使用這些物品（如果狀態不存在）",
+      "IgnoreStatus": "忽略狀態",
+      "IgnoreStatusHelp": "AutoDuty 將在運行時和每次循環間始終使用這些物品（即使狀態已存在）",
+      "MinTimeRemaining": "最短剩餘時間",
+      "MinTimeRemainingHelp": "如果狀態剩餘時間少於此值（分鐘），將使用這些物品",
+      "ItemName": "物品名稱",
+      "ItemNameHint": "開始輸入物品名稱以搜尋",
+      "AddItem": "新增物品",
+      "Name": "使用消耗品"
+    },
+    "ExecuteCommands": {
+      "ExecuteCommandsHelp": "執行指令\n例：{0}",
+      "Name": "執行指令",
+      "CommandInputHint": "輸入以 / 開頭的指令",
+      "AddCommand": "新增指令"
+    },
+    "Wait": {
+      "WaitTime": "等待時間（毫秒）",
+      "WaitOnPlugins": "等待指定插件完成其動作",
+      "Name": "等待",
+      "WaitTimeHelp": "將所有 AutoDuty 循環間處理延遲 X 秒。"
+    },
+    "ExpandAll": "全部展開",
+    "CollapseAll": "全部摺疊",
+    "Executing": "正在執行：{0}",
     "JobQuest": {
       "Name": "職業任務",
       "Help": "使用 Questionable 完成目前職業可接的職業任務",
@@ -72,63 +129,6 @@
       "Minutes": "分鐘",
       "TimeoutHelp": "單個任務超過此時間會停止 Questionable 並跳過該任務。0 為不限時。",
       "ClearSkipped": "重試已跳過的任務（{0}）"
-    },
-    "Shop": {
-      "Name": "商店購物",
-      "Help": "依 Knightshopper 中的設定從各類商店購買物品",
-      "CurrencySelection": "貨幣"
-    },
-    "Desynth": {
-      "Name": "分解裝備",
-      "OnlySkillUps": "僅提升分解熟練度時分解",
-      "ItemLevelLimit": "物品等級限制",
-      "ItemLevelLimitHelp": "當你的分解技能達到物品等級 + 此限制時，停止分解該物品。",
-      "NQOnly": "只分解NQ物品",
-      "ProtectGearsets": "保護套裝",
-      "ProtectGearsetterUpgrades": "保護 Gearsetter 的升級候選裝備不被自動分解",
-      "ProtectGearsetterUpgradesHelp": "同時保護 Gearsetter 推薦用於升級任一套裝的物品，即使它們尚未被裝備。需要 Gearsetter 插件。",
-      "Categories": "分解類別"
-    },
-    "Coffers": {
-      "Name": "開啟裝備箱",
-      "Help": "AutoDuty 將開啟裝備箱（例如騎士武器箱）",
-      "OpenCoffersWithGearset": "使用套裝開啟寶箱：",
-      "CurrentGearset": "當前套裝",
-      "UseBlacklist": "使用黑名單",
-      "UseBlacklistHelp": "可選擇禁止某些寶箱自動開啟。",
-      "SelectCoffer": "選擇寶箱",
-      "CofferName": "寶箱名稱",
-      "CofferNameHint": "開始輸入寶箱名稱以搜尋",
-      "AddCoffer": "新增寶箱"
-    },
-    "Retire": {
-      "Name": "前往待機點",
-      "LifestreamNotRegistered": "未在 Lifestream 中登記",
-      "AdjustForDutyModes": "根據啟用的副本模式調整",
-      "AdjustForDutyModesHelp": "冒險者分隊模式將返回軍營。\n探索深層副本不執行任何操作"
-    },
-    "ConsumeItems": {
-      "Name": "使用消耗品",
-      "AutoConsumeHelp": "AutoDuty 將在運行時使用這些物品（如果狀態不存在）",
-      "IgnoreStatus": "忽略狀態",
-      "IgnoreStatusHelp": "AutoDuty 將在運行時使用這些物品（即使狀態已存在）",
-      "MinTimeRemaining": "最短剩餘時間",
-      "MinTimeRemainingHelp": "如果狀態剩餘時間少於此值（分鐘），將使用這些物品",
-      "ItemName": "物品名稱",
-      "ItemNameHint": "開始輸入物品名稱以搜尋",
-      "AddItem": "新增物品"
-    },
-    "ExecuteCommands": {
-      "Name": "執行指令",
-      "ExecuteCommandsHelp": "在所有循環開始時執行命令\n例：{0}",
-      "CommandInputHint": "輸入以 / 開頭的指令",
-      "AddCommand": "新增指令"
-    },
-    "Wait": {
-      "Name": "等待",
-      "WaitTime": "（秒）循環間等待時間",
-      "WaitOnPlugins": "等待指定插件完成其操作",
-      "WaitTimeHelp": "將所有 AutoDuty 循環間處理延遲 X 秒。"
     },
     "AutoRetainerMultiMode": {
       "Name": "AutoRetainer 多角色模式"

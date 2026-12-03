@@ -66,6 +66,7 @@
       "Familiars": "使魔 {0}/{1}",
       "Familiar": "使魔",
       "Rank": "等级",
+      "Classification": "种属",
       "CustomFull": "队伍已满（最多 {0} 只）\n取消勾选一只后才能选择其他使魔",
       "ClearRanks": "清除已保存的等级",
       "ClearRanksHelp": "忘记已保存的等级\n按住 Ctrl 点击",
@@ -129,6 +130,7 @@
       "MinimumTeamCount": "Crucible 至少需要选择 3 只使魔",
       "RecommendedTeamCap": "队伍上限",
       "RecommendedTeamCapClear": "取消上限",
+      "NoClassificationLock": "所有种属",
       "Degrees": {
         "Standard": "标准",
         "First": "一阶",
