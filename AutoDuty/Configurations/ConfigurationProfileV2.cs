@@ -877,7 +877,7 @@ public class ConfigurationProfileV2
                 ImGui.SameLine();
 
                 bool deleted = false;
-                if (ImGui.GetIO().KeyCtrl)
+                if (!actionConfig.Locked && ImGui.GetIO().KeyCtrl)
                     using (ImRaii.PushColor(ImGuiCol.Button, ImGuiHelper.AccentRed with { W = 0.15f.Scale() }))
                     using (ImRaii.PushColor(ImGuiCol.Text, ImGuiHelper.AccentRed))
                     using (ImRaii.PushFont(UiBuilder.IconFont))
