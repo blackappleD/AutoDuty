@@ -22,7 +22,8 @@
       "ExecuteCommands": "執行指令",
       "Wait": "等待(?)",
       "PlaySound": "音效",
-      "JobQuest": "職業任務"
+      "JobQuest": "職業任務",
+      "Retire": "前往待機點"
     },
     "Tooltip": {
       "TurnIn": "點擊前往軍隊總部，並呼叫 AutoRetainer 執行繳交",

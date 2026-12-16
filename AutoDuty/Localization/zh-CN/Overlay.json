@@ -22,7 +22,8 @@
       "ExecuteCommands": "执行命令",
       "Wait": "等待(?)",
       "PlaySound": "提示音",
-      "Shop": "购物"
+      "Shop": "购物",
+      "Retire": "前往待机点"
     },
     "Tooltip": {
       "TurnIn": "点击前往大国防联军补给处，并调用 AutoRetainer 的军票上缴功能",
