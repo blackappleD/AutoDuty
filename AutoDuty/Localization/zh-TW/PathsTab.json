@@ -10,6 +10,9 @@
     "DownloadPaths": "下載路徑",
     "BrokenStatus": "已損壞",
     "Separator": " => ",
-    "ClearJobSelection": "清除此副本的職業選擇"
+    "ClearJobSelection": "清除此副本的職業選擇",
+    "Notes": {
+      "QarnFruitOfKnowledge": "若仍持有知識果實，則折返。"
+    }
   }
 }

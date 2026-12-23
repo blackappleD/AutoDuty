@@ -45,7 +45,11 @@ namespace AutoDuty.Data
             if (!pathAction.Note.IsNullOrEmpty())
             {
                 results.Add((v4, " | "));
-                results.Add((index == Plugin.indexer ? v4 : new Vector4(0, 1, 0, 1), $"{pathAction.Note}"));
+                results.Add((index == Plugin.indexer ? v4 : new Vector4(0, 1, 0, 1), pathAction.Note switch
+                {
+                    "Goes back if you still have the Fruit of Knowledge." => Managers.Loc.Get("PathsTab.Notes.QarnFruitOfKnowledge"),
+                    _ => pathAction.Note
+                }));
             }
 
             if (pathAction.Conditions.Count != 0)

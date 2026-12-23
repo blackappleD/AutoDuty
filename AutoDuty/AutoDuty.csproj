@@ -3,7 +3,8 @@
   <PropertyGroup>
     <Authors></Authors>
     <Company></Company>
-    <Version>0.0.0.0</Version>
+    <Version Condition="'$(AssemblyVersion)' == ''">0.0.0.2001</Version>
+    <Version Condition="'$(AssemblyVersion)' != ''">$(AssemblyVersion)</Version>
     <Description>AutoDuty</Description>
     <Copyright></Copyright>
     <PackageProjectUrl></PackageProjectUrl>

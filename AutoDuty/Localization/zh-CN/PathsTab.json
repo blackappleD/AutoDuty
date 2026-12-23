@@ -10,6 +10,9 @@
     "DownloadPaths": "下载官方脚本库",
     "BrokenStatus": "已损坏",
     "Separator": " => ",
-    "ClearJobSelection": "清除此副本的职业选择"
+    "ClearJobSelection": "清除此副本的职业选择",
+    "Notes": {
+      "QarnFruitOfKnowledge": "若仍持有知识果实，则折返。"
+    }
   }
 }

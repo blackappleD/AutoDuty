@@ -10,6 +10,9 @@
     "DownloadPaths": "Download Paths",
     "BrokenStatus": "BROKEN",
     "Separator": " => ",
-    "ClearJobSelection": "Clear job selection for this Duty"
+    "ClearJobSelection": "Clear job selection for this Duty",
+    "Notes": {
+      "QarnFruitOfKnowledge": "Goes back if you still have the Fruit of Knowledge."
+    }
   }
 }
