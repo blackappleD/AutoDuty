@@ -10,7 +10,9 @@ using FFXIVClientStructs.FFXIV.Client.UI.Agent;
 namespace AutoDuty.Helpers
 {
     using System;
+    using System.Collections.Generic;
     using System.Linq;
+    using Dalamud.Plugin.Services;
     using Dalamud.Utility;
     using FFXIVClientStructs.FFXIV.Client.Game.Control;
     using Lumina.Excel.Sheets;
@@ -92,17 +94,16 @@ namespace AutoDuty.Helpers
         }
 
         internal static unsafe bool IsValid =>
-            Control.GetLocalPlayer() != null
-         && ThreadSafety.IsMainThread
-         && Svc.Condition.Any()
-         && !Svc.Condition[ConditionFlag.BetweenAreas]
-         && !Svc.Condition[ConditionFlag.BetweenAreas51]
-         && Player.Available
-         && Player.Interactable;
+            Control.GetLocalPlayer() != null             &&
+            ThreadSafety.IsMainThread                    &&
+            Svc.Condition.Any()                          &&
+            !Svc.Condition[ConditionFlag.BetweenAreas]   &&
+            !Svc.Condition[ConditionFlag.BetweenAreas51] &&
+            Player.Available                             &&
+            Player.Interactable;
 
-        internal static bool IsJumping => Svc.Condition.Any()
-        && (Svc.Condition[ConditionFlag.Jumping]
-        || Svc.Condition[ConditionFlag.Jumping61]);
+        internal static bool IsJumping => 
+            Svc.Condition.Any(ConditionFlag.Jumping, ConditionFlag.Jumping61);
 
         internal static unsafe bool IsAnimationLocked => ActionManager.Instance()->AnimationLock > 0;
 
@@ -116,22 +117,16 @@ namespace AutoDuty.Helpers
 
         internal static bool IsOccupiedFull => IsOccupied || IsAnimationLocked;
 
+        public static bool CanQueue => Svc.Condition.Any() && HasConditionPermission(119, 120);
+
+        public static unsafe bool HasConditionPermission(uint          id)  => Conditions.Instance()->HasPermission(id);
+        public static unsafe bool HasConditionPermission(params uint[] ids) => ids.All(id => Conditions.Instance()->HasPermission(id));
+
         internal static unsafe bool IsCasting => Player.Character->IsCasting;
 
         internal static unsafe bool IsMoving => AgentMap.Instance()->IsPlayerMoving;
 
-        internal static unsafe bool InCombat => Svc.Condition[ConditionFlag.InCombat];
-
-
-        /*internal static unsafe short GetCurrentItemLevelFromGearSet(int gearsetId = -1, bool updateGearsetBeforeCheck = true)
-        {
-            RaptureGearsetModule* gearsetModule = RaptureGearsetModule.Instance();
-            if (gearsetId < 0)
-                gearsetId = gearsetModule->CurrentGearsetIndex;
-            if (updateGearsetBeforeCheck)
-                gearsetModule->UpdateGearset(gearsetId);
-            return gearsetModule->GetGearset(gearsetId)->ItemLevel;
-        }*/
+        internal static unsafe bool InCombat => Svc.Condition[ConditionFlag.InCombat] || PartyHelper.PartyInCombat();
 
         internal static Job GetJob() => Player.Available ? Player.Job : Plugin.jobLastKnown;
 
