@@ -12,7 +12,24 @@
     "Separator": " => ",
     "ClearJobSelection": "Clear job selection for this Duty",
     "Notes": {
-      "QarnFruitOfKnowledge": "Goes back if you still have the Fruit of Knowledge."
+      "QarnFruitOfKnowledge": "Goes back if you still have the Fruit of Knowledge.",
+      "BismarckMeleeWait": "allow time for melees to kill stuff before stopping AI",
+      "BismarckFirstDragonkiller": "First Dragonkiller",
+      "BismarckSecondDragonkiller": "Second Dragonkiller",
+      "BismarckWaitEither": "Loop until any dragonkiller spawns",
+      "BismarckFirstUsed": "Something else got the first one",
+      "BismarckDragonkiller": "Dragonkiller",
+      "BismarckSecondUsed": "Something got the second",
+      "BismarckCarapace": "Chitin Carapace (4421)",
+      "BismarckJump": "Wait for jumping from the shell",
+      "BismarckLand": "and land before moving...",
+      "BismarckBubble": "Vapor Bubble",
+      "BismarckMeleeAI": "allow ai for melees untill the bubbles show up",
+      "BismarckResume": "back to the scripted events",
+      "BismarckKnockback": "Wait away from the edge to maybe survive the random KB",
+      "BismarckWaitOne": "Loop until one spawns",
+      "BismarckUsed": "Something else got it",
+      "BismarckCorona": "Corona (4422)"
     }
   }
 }

@@ -48,6 +48,23 @@ namespace AutoDuty.Data
                 results.Add((index == Plugin.indexer ? v4 : new Vector4(0, 1, 0, 1), pathAction.Note switch
                 {
                     "Goes back if you still have the Fruit of Knowledge." => Managers.Loc.Get("PathsTab.Notes.QarnFruitOfKnowledge"),
+                    "allow time for melees to kill stuff before stopping AI" => Managers.Loc.Get("PathsTab.Notes.BismarckMeleeWait"),
+                    "First Dragonkiller" => Managers.Loc.Get("PathsTab.Notes.BismarckFirstDragonkiller"),
+                    "Second Dragonkiller" => Managers.Loc.Get("PathsTab.Notes.BismarckSecondDragonkiller"),
+                    "Loop until any dragonkiller spawns" => Managers.Loc.Get("PathsTab.Notes.BismarckWaitEither"),
+                    "Something else got the first one" => Managers.Loc.Get("PathsTab.Notes.BismarckFirstUsed"),
+                    "Dragonkiller" => Managers.Loc.Get("PathsTab.Notes.BismarckDragonkiller"),
+                    "Something got the second" => Managers.Loc.Get("PathsTab.Notes.BismarckSecondUsed"),
+                    "Chitin Carapace (4421)" => Managers.Loc.Get("PathsTab.Notes.BismarckCarapace"),
+                    "Wait for jumping from the shell" => Managers.Loc.Get("PathsTab.Notes.BismarckJump"),
+                    "and land before moving..." => Managers.Loc.Get("PathsTab.Notes.BismarckLand"),
+                    "Vapor Bubble" => Managers.Loc.Get("PathsTab.Notes.BismarckBubble"),
+                    "allow ai for melees untill the bubbles show up" => Managers.Loc.Get("PathsTab.Notes.BismarckMeleeAI"),
+                    "back to the scripted events" => Managers.Loc.Get("PathsTab.Notes.BismarckResume"),
+                    "Wait away from the edge to maybe survive the random KB" => Managers.Loc.Get("PathsTab.Notes.BismarckKnockback"),
+                    "Loop until one spawns" => Managers.Loc.Get("PathsTab.Notes.BismarckWaitOne"),
+                    "Something else got it" => Managers.Loc.Get("PathsTab.Notes.BismarckUsed"),
+                    "Corona (4422)" => Managers.Loc.Get("PathsTab.Notes.BismarckCorona"),
                     _ => pathAction.Note
                 }));
             }

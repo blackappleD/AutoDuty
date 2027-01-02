@@ -12,7 +12,24 @@
     "Separator": " => ",
     "ClearJobSelection": "清除此副本的职业选择",
     "Notes": {
-      "QarnFruitOfKnowledge": "若仍持有知识果实，则折返。"
+      "QarnFruitOfKnowledge": "若仍持有知识果实，则折返。",
+      "BismarckMeleeWait": "先让近战清完小怪，再停用 AI。",
+      "BismarckFirstDragonkiller": "第一台捕龙弩",
+      "BismarckSecondDragonkiller": "第二台捕龙弩",
+      "BismarckWaitEither": "循环检查，直到任意一台捕龙弩可用。",
+      "BismarckFirstUsed": "第一台捕龙弩已被使用。",
+      "BismarckDragonkiller": "捕龙弩",
+      "BismarckSecondUsed": "第二台捕龙弩已被使用。",
+      "BismarckCarapace": "俾斯麦的甲壳（4421）",
+      "BismarckJump": "等待角色从甲壳上跳下。",
+      "BismarckLand": "落地后再移动……",
+      "BismarckBubble": "水汽泡",
+      "BismarckMeleeAI": "水汽泡出现前，为近战启用 AI。",
+      "BismarckResume": "继续按脚本行动。",
+      "BismarckKnockback": "远离边缘等待，降低被随机击退打落的风险。",
+      "BismarckWaitOne": "循环检查，直到捕龙弩可用。",
+      "BismarckUsed": "这台捕龙弩已被使用。",
+      "BismarckCorona": "俾斯麦的核心（4422）"
     }
   }
 }
